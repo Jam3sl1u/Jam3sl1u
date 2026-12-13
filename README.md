@@ -1,10 +1,10 @@
-# Hey, I'm James Liu 👋
+# James Liu
 
 **Software Engineer | UC Irvine Computer Science '27**
 
 I build full-stack applications and practical AI systems using TypeScript, React, Python, and AWS.
 
-Currently developing AI applications at UCI Beall Applied Innovation, with experience in RAG, LLM evaluation, and systems optimization. Recent work reduced context tokens by 74% and p95 latency by 50% on a 40-turn benchmark.
+Currently developing AI applications at UCI Beall Applied Innovation, with experience in RAG, LLM evaluation, and systems optimization.
 
 Seeking full-time software engineering opportunities starting July 2027.
 
